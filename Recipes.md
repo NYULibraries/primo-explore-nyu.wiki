@@ -1,5 +1,32 @@
 CSS recipes
 
+## Application colors
+
+Following [this recipe from ExLibris](https://github.com/ExLibrisGroup/primo-explore-package/tree/master/VIEW_CODE/css#css-recipe-1---color-scheme-starting-from-august-2016-release) we can create a color scheme.
+
+Create or opening existing file in the view folder `colors.json`:
+
+```js
+{
+  "primary": "#57068c",
+  "secondary" : "#42056a",
+  "backgroundColor" : "white",
+  "links": "#027bc2",
+  "warning": "#c50f3c",
+  "positive": "#799a05",
+  "negative": "#0aa3fc",
+  "notice": "#e08303"
+}
+```
+
+From the root of the `primo-explore-devenv` project run the following:
+
+```
+gulp app-css --view VIEW_CODE
+```
+
+Where `VIEW_CODE` is the name of the view subfolder. This should create a file at `VIEW_CODE/css/app-colors.css` with new styles keying off the `primary` color.
+
 ## Disable login
 
 ```
