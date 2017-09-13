@@ -1,5 +1,3 @@
-# Packages
-
 There are many user-contributed packages that could be implemented for additional functionality:
 
 https://github.com/search?q=primo-explore

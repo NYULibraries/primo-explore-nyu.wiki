@@ -1,5 +1,3 @@
-# Recipes
-
 ## Disable login
 
 ```
