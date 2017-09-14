@@ -40,9 +40,11 @@ prm-user-area {
 
 ```
 prm-user-area .user-language,
-prm-change-lang {
+prm-change-lang,
+.overlay-menu-item prm-icon[icon-definition="earth"] {
   display: none;
 }
+
 ```
 
 ## Disable built-in e-Shelf
