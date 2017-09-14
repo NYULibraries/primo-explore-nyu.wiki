@@ -28,6 +28,10 @@ https://www.npmjs.com/package/primo-explore-getit-to-link-resolver
 
 https://www.npmjs.com/package/primo-explore-custom-library-card-menu
 
+## Add custom search bookmark filter menu
+
+https://www.npmjs.com/package/primo-explore-custom-search-bookmark-filter
+
 ## Add custom pushTo actions
 
 https://www.npmjs.com/package/primo-explore-custom-actions
