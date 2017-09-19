@@ -75,7 +75,8 @@ https://knowledge.exlibrisgroup.com/Primo/Knowledge_Articles/How_to_disable_the_
 ## Hide Browse button from main mainmenu
 
 ```css
-prm-main-menu[menu-type=menu] a.md-button[aria-label='mainmenu.label.Browse'] {
+a.md-button[aria-label="Browse"],
+a.md-button[aria-label="mainmenu.label.Browse"] {
   display: none;
 }
 ```
