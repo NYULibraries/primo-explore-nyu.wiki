@@ -29,7 +29,7 @@ Where `VIEW_CODE` is the name of the view subfolder. This should create a file a
 
 ## Disable login
 
-```
+```css
 prm-alert-bar,
 prm-user-area {
   display: none !important;
@@ -38,7 +38,7 @@ prm-user-area {
 
 ## Hide language settings
 
-```
+```css
 prm-user-area .user-language,
 prm-change-lang,
 .overlay-menu-item prm-icon[icon-definition="earth"] {
@@ -49,7 +49,7 @@ prm-change-lang,
 
 ## Disable built-in e-Shelf
 
-```
+```css
 .pin-button,
 prm-favorites-labels,
 prm-search-bookmark-filter a[aria-label='Go to my favorites'],
@@ -65,13 +65,17 @@ If you've changed the Back Office value of `nui.favorites.goFavorites.tooltip` t
 
 https://knowledge.exlibrisgroup.com/Primo/Knowledge_Articles/How_to_disable_the_tags_in_Primo_classic_and_new_UI
 
-```
+```css
 [aria-label="Tags"],
-#tags,
-a.md-button[aria-label="Tags"],
-a.md-buttom[aria-label="nui.mainmenu.label.tags"] {
+#tags {
   display: none;
 }
 ```
 
-If you've changed the Back office value of `nui.mainmenu.label.tags` then make sure you change the value of `Tags` to the new value.
+## Hide Browse button from main mainmenu
+
+```css
+prm-main-menu[menu-type=menu] a.md-button[aria-label='nui.mainmenu.label.Browse'] {
+  display: none;
+}
+```
