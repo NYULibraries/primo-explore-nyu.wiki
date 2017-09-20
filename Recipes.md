@@ -80,3 +80,25 @@ a.md-button[aria-label="mainmenu.label.Browse"] {
   display: none;
 }
 ```
+
+## Disable availability links
+
+```css
+/* Hide Get It section from Full View */
+[aria-label="Get It"],
+&[id^='getit_link1_'] {
+  display: none;
+}
+
+/* Hide availability links from brief and full results */
+prm-brief-result-container prm-search-result-availability-line > *:not(:last-child),
+prm-full-view prm-search-result-availability-line > *:not(:last-child),
+prm-full-view prm-search-result-availability-line-after a.check-avail-link {
+  display: none;
+}
+
+/* Hide OPAC info from full view, but not the section */
+prm-opac > *:not(:last-child) {
+  display: none;
+}
+```
