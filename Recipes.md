@@ -86,7 +86,7 @@ a.md-button[aria-label="mainmenu.label.Browse"] {
 ```css
 /* Hide Get It section from Full View */
 [aria-label="Get It"],
-&[id^='getit_link1_'] {
+[id^='getit_link1_'] {
   display: none;
 }
 
