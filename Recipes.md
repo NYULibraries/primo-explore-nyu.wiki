@@ -102,3 +102,13 @@ prm-opac > *:not(:last-child) {
   display: none;
 }
 ```
+
+## Hide Additional Options from full display
+
+```css
+/* Hide "Additional Services" section in full page view */
+[aria-label="Additional Services"],
+[id^='getit_link2'] {
+  display: none;
+}
+```
