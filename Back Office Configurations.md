@@ -1,3 +1,7 @@
+## Page title
+
+Change page title from "Primo by Ex Libris" by going to "FE & Delivery" > "FE Code Tables", selecting "Edit" for "Header/Footer Tiles", then changing the value of "default.nui.brief.title" to "Bobcat - {{query}}" where language="en_US"
+
 ## Send/Share options
 
 Enable or disable built-in Send/Share options for detail page at "FE & Delivery" > "FE Mapping Tables", selecting "Edit" for "Actions List", then selecting the institution in question from the "Owner" dropdown.
