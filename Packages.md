@@ -35,3 +35,7 @@ https://www.npmjs.com/package/primo-explore-custom-search-bookmark-filter
 ## Add custom pushTo actions
 
 https://www.npmjs.com/package/primo-explore-custom-actions
+
+## Add a nav menu under the search bar
+
+https://www.npmjs.com/package/primo-explore-search-bar-sub-menu
