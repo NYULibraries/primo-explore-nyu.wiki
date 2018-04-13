@@ -226,7 +226,7 @@ angular.module('myModule', [])
     // long function here
   }])
 ```
-
+becomes...
 ```js
 // myModule.module.js
 import myController from './controllers/myController.js';
@@ -350,7 +350,7 @@ Note: a 'prepare' if using a transpilation-based workflow, a `prepare` script is
 }
 ```
 
-To publish:
+To [publish](https://docs.npmjs.com/cli/publish):
 
 ```bash
 npm publish
