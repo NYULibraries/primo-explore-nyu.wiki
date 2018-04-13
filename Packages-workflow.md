@@ -140,7 +140,7 @@ module.exports = function(config) {
 
 ```
 
-### Testing with babel
+## Testing with babel
 
 ```bash
 yarn add karma-babel-preprocessor --dev
@@ -177,7 +177,7 @@ module.exports = function(config) {
 
 ```
 
-### JSON fixtures
+## JSON fixtures
 
 More info: [karma-json-fixtures-preprocessor](https://www.npmjs.com/package/karma-json-fixtures-preprocessor)
 
@@ -213,7 +213,7 @@ it('should match fixture', () => {
 })
 ```
 
-### Webpack, Istanbul, and Coveralls
+## Webpack, Istanbul, and Coveralls
 
 [karma-webpack](https://github.com/webpack-contrib/karma-webpack) allows for the modularization of your module's code, while still working with your tests.
 ##### Example
