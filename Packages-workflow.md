@@ -345,9 +345,32 @@ Note: a 'prepare' if using a transpilation-based workflow, a `prepare` script is
     "babelify": "yarn babel src --out-dir dist --ignore *.spec.js,coverage",
     "build": "yarn babelify; yarn copy-css",
     "build:watch": "yarn build --watch",
-    "prepare": "yarn build"
+    "prepare": "BABEL_ENV=production yarn build"
   },
 }
+```
+Using the 'env' key in `.babelrc` avoids coveralls/istanbul babel transpilation from affecting the published module, since this is unnecessary.
+
+#### .babelrc
+```json
+{
+  "presets": [
+    "es2015"
+  ],
+  "plugins": [
+    "my-production-or-dev-plugin"
+  ],
+  "env": {
+    "development": {
+      "plugins": [
+        "my-dev-plugin",
+        "istanbul"
+      ],
+    }
+  },
+  "sourceMaps": "both"
+}
+
 ```
 
 To [publish](https://docs.npmjs.com/cli/publish):
