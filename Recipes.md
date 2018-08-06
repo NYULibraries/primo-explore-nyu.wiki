@@ -36,7 +36,7 @@ prm-user-area {
 }
 ```
 
-## Hide language settings
+### Hide language settings
 
 ```css
 prm-user-area .user-language,
