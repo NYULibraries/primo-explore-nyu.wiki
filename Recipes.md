@@ -1,6 +1,6 @@
-CSS recipes
+## CSS recipes
 
-## Application colors
+### Application colors
 
 Following [this recipe from ExLibris](https://github.com/ExLibrisGroup/primo-explore-package/tree/master/VIEW_CODE/css#css-recipe-1---color-scheme-starting-from-august-2016-release) we can create a color scheme.
 
@@ -27,7 +27,7 @@ gulp app-css --view VIEW_CODE
 
 Where `VIEW_CODE` is the name of the view subfolder. This should create a file at `VIEW_CODE/css/app-colors.css` with new styles keying off the `primary` color.
 
-## Disable login
+### Disable login
 
 ```css
 prm-alert-bar,
@@ -47,7 +47,7 @@ prm-change-lang,
 
 ```
 
-## Disable built-in e-Shelf
+### Disable built-in e-Shelf
 
 ```css
 .pin-button,
@@ -61,7 +61,7 @@ prm-favorites md-tab-item:first-child {
 
 If you've changed the Back Office value of `nui.favorites.goFavorites.tooltip` then make sure you change the value of `Go to my favorites` to the new value.
 
-## Hide tags
+### Hide tags
 
 https://knowledge.exlibrisgroup.com/Primo/Knowledge_Articles/How_to_disable_the_tags_in_Primo_classic_and_new_UI
 
@@ -72,7 +72,7 @@ https://knowledge.exlibrisgroup.com/Primo/Knowledge_Articles/How_to_disable_the_
 }
 ```
 
-## Hide Browse button from main mainmenu
+### Hide Browse button from main mainmenu
 
 ```css
 a.md-button[aria-label="Browse"],
@@ -81,7 +81,7 @@ a.md-button[aria-label="mainmenu.label.Browse"] {
 }
 ```
 
-## Disable availability links
+### Disable availability links
 
 ```css
 /* Hide Get It section from Full View */
@@ -103,7 +103,7 @@ prm-opac > *:not(:last-child) {
 }
 ```
 
-## Hide Additional Options from full display
+### Hide Additional Options from full display
 
 ```css
 /* Hide "Additional Services" section in full page view */
