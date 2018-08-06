@@ -42,7 +42,11 @@ https://www.npmjs.com/package/primo-explore-search-bar-sub-menu
 
 ## Hide permalink and add placeholder text
 
-### `js/permalinkPlaceholder.js`
+You can add the following recipe to your `CENTRAL_PACKAGE` to hide permalinks for certain views and then actively enable the permalink on the specific view:
+
+### `CENTRAL_PACKAGE`
+
+#### `js/permalinkPlaceholder.js`
 
 ```javascript
 export let permalinkPlaceholder = angular
@@ -79,7 +83,7 @@ export let permalinkPlaceholder = angular
   });
 ```
 
-### `js/main.js`
+#### `js/main.js`
 
 ```javascript
 import { permalinkPlaceholder } from './permalinkPlaceholder';
@@ -95,11 +99,20 @@ app
   })
 ```
 
-### `css/main.scss`
+#### `css/main.scss`
 
 ```scss
 // Force hiding of permalink
 prm-permalink > div {
   display: none !important;
+}
+```
+
+### `NYU-NUI`
+
+```scss
+// Force permalink to Display
+prm-permalink > div {
+  display: block !important;
 }
 ```
